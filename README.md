@@ -309,6 +309,12 @@ The planned licensing approach is CC BY 4.0 for original educational documentati
 - [FreeCAD](https://www.freecad.org/)
 - [ROS documentation](https://docs.ros.org/)
 
+## License and disclaimer
+
+- [CC BY 4.0](LICENSE) — original documentation, explanatory notes and diagrams.
+- [MIT License](LICENSE-CODE) — independently developed source code, scripts and examples.
+- [Disclaimer and licensing scope](DISCLAIMER.md) — independent personal work; provided as-is; verify before use; third-party rights and existing licenses remain intact.
+
 ## Author
 
 **Ramakrishna Kommineni** — [GitHub](https://github.com/imramakrishnak)
